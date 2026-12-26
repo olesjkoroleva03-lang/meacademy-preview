@@ -1,0 +1,432 @@
+.top,
+.row,
+.foot,
+.who,
+.pager {
+  display: flex;
+  align-items: center;
+}
+.top,
+.foot {
+  justify-content: space-between;
+}
+.top {
+  align-items: flex-end;
+  margin-bottom: 38rem;
+}
+.pager {
+  gap: 12rem;
+  color: #686277;
+  font-size: 14rem;
+}
+.pager span {
+  margin-right: 6rem;
+}
+.arrow {
+  width: 54rem;
+  height: 54rem;
+  border-radius: 50%;
+  border: 1rem solid #cbbfdf;
+  display: grid;
+  place-items: center;
+}
+.arrow:before {
+  content: "";
+  width: 8rem;
+  height: 8rem;
+  border: solid currentColor;
+  border-width: 0 2rem 2rem 0;
+  transform: rotate(135deg);
+}
+.arrow.dark:before {
+  transform: rotate(-45deg);
+}
+.case {
+  background: var(--ink);
+  color: white;
+  padding: 14rem;
+  border-radius: 32rem;
+  display: grid;
+  grid-template-columns: 37% 1fr;
+  gap: 46rem;
+}
+.portrait {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22rem;
+  height: 480rem;
+}
+.portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 7%;
+}
+.tag {
+  position: absolute;
+  top: 16rem;
+  left: 16rem;
+  padding: 8rem 15rem;
+  background: var(--violet);
+  border-radius: 50rem;
+  font-size: 13rem;
+}
+.caption {
+  position: absolute;
+  bottom: 16rem;
+  left: 16rem;
+  right: 16rem;
+  padding: 16rem 20rem;
+  border-radius: 20rem;
+  background: #fffffff5;
+  color: var(--ink);
+  font-size: 14rem;
+}
+.caption h3 {
+  margin-bottom: 5rem;
+}
+.story {
+  padding: 26rem 32rem 20rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.story h2 {
+  font-size: 46rem;
+}
+.story h2 span {
+  color: #c3b4eb;
+}
+blockquote {
+  font-size: 23rem;
+  letter-spacing: -0.04em;
+  line-height: 1.35;
+  max-width: 660rem;
+}
+.foot {
+  border-top: 1rem solid #ffffff26;
+  padding-top: 24rem;
+}
+.who {
+  gap: 12rem;
+  font-size: 15rem;
+}
+.who img {
+  background: #f3eef6;
+  width: 56rem;
+  height: 56rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+}
+.who span {
+  display: block;
+  color: #b9b3c9;
+  font-size: 13rem;
+  margin-bottom: 3rem;
+}
+.story .btn {
+  background: white;
+  color: var(--ink);
+  height: 56rem;
+  padding: 0 36rem;
+}
+.practice {
+  position: absolute;
+  right: 16rem;
+  top: 16rem;
+  width: 138rem;
+  height: 98rem;
+  border: 4rem solid white;
+  border-radius: 18rem;
+  overflow: hidden;
+}
+.practice img {
+  object-position: center;
+}
+.row {
+  margin-top: 16rem;
+  gap: 14rem;
+}
+.person {
+  flex: 1;
+  background: var(--light);
+  padding: 10rem 10rem 16rem;
+  border-radius: 22rem;
+  font-size: 16rem;
+  position: relative;
+  line-height: 1.18;
+}
+.person img {
+  display: block;
+  width: 100%;
+  height: 154rem;
+  border-radius: 15rem;
+  object-fit: cover;
+  object-position: 50% 5%;
+  margin-bottom: 12rem;
+}
+.person div {
+  padding-left: 6rem;
+}
+.person span {
+  position: absolute;
+  bottom: 17rem;
+  right: 12rem;
+  background: white;
+  border-radius: 50%;
+  width: 32rem;
+  height: 32rem;
+  display: grid;
+  place-items: center;
+  font-size: 18rem;
+}
+@media (max-width: 999px) {
+  #graduates small {
+    font-size: 10rem;
+    margin-bottom: 12rem;
+  }
+  #graduates h2 {
+    font-size: 29rem;
+    line-height: 1.04;
+  }
+  .top {
+    margin-bottom: 22rem;
+  }
+  .pager {
+    display: none;
+  }
+  .case {
+    display: block;
+    border-radius: 26rem;
+    padding: 10rem;
+  }
+  .portrait {
+    height: 288rem;
+    border-radius: 18rem;
+  }
+  .tag {
+    top: 10rem;
+    left: 10rem;
+    font-size: 10rem;
+    padding: 6rem 10rem;
+  }
+  .practice {
+    width: 86rem;
+    height: 68rem;
+    top: 10rem;
+    right: 10rem;
+    border-width: 3rem;
+    border-radius: 14rem;
+  }
+  .caption {
+    inset: auto 10rem 10rem;
+    padding: 10rem 14rem;
+    font-size: 12rem;
+    border-radius: 15rem;
+  }
+  .caption h3 {
+    font-size: 20rem;
+    margin-bottom: 3rem;
+  }
+  .story {
+    padding: 20rem 8rem 8rem;
+    gap: 16rem;
+  }
+  .story h2 {
+    font-size: 28rem;
+  }
+  .story h2 span {
+    display: block;
+  }
+  .story small {
+    display: none;
+  }
+  blockquote {
+    font-size: 16rem;
+    line-height: 1.4;
+  }
+  .foot {
+    padding-top: 14rem;
+    grid-template-columns: 1fr;
+    display: grid;
+    gap: 18rem;
+  }
+  .who {
+    font-size: 14rem;
+  }
+  .who img {
+    width: 44rem;
+    height: 44rem;
+  }
+  .who span {
+    font-size: 11rem;
+  }
+  .story .btn {
+    width: 100%;
+    height: 52rem;
+    font-size: 15rem;
+  }
+  .row {
+    margin-right: -16rem;
+    overflow-x: auto;
+    gap: 10rem;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+    padding-right: 16rem;
+  }
+  .person {
+    flex: none;
+    width: 155rem;
+    font-size: 13rem;
+    padding: 8rem 8rem 12rem;
+    border-radius: 18rem;
+  }
+  .person img {
+    height: 120rem;
+  }
+  .person span {
+    width: 25rem;
+    height: 25rem;
+    right: 9rem;
+    bottom: 12rem;
+    font-size: 14rem;
+  }
+  .person div {
+    padding-left: 2rem;
+  }
+}
+.row {
+  align-items: stretch;
+}
+.row .person {
+  display: flex;
+  flex-direction: column;
+  border-radius: 22rem;
+  padding: 10rem 10rem 17rem;
+}
+.row .person img {
+  background: #faf7fc;
+  mix-blend-mode: normal;
+  filter: brightness(1.043);
+  border-radius: 16rem;
+  height: 150rem;
+  object-position: center 4%;
+  margin-bottom: 13rem;
+}
+.row .person h3 {
+  font-size: 17rem;
+  line-height: 1.13;
+  letter-spacing: -0.045em;
+  margin: 0 6rem 7rem;
+  max-width: 145rem;
+}
+.row .person p {
+  font-size: 12rem;
+  color: #686277;
+  line-height: 1.34;
+  letter-spacing: -0.025em;
+  margin: 0 6rem 22rem;
+}
+.row .person button {
+  margin: auto 6rem 0;
+  font-size: 13rem;
+  font-weight: 700;
+  gap: 7rem;
+}
+.row .person button:before {
+  width: 7rem;
+  height: 7rem;
+}
+@media (max-width: 999px) {
+  .row .person {
+    flex: 0 0 202rem;
+  }
+  .row .person img {
+    height: 142rem;
+  }
+  .row .person h3 {
+    font-size: 16rem;
+  }
+  .row .person p {
+    margin-bottom: 18rem;
+  }
+}
+
+#graduates h2 {
+  max-width: none;
+}
+#graduates .person {
+  scroll-snap-align: start;
+}
+#graduates .person button:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+#graduates .person:hover {
+  background: #eae2f2;
+}
+#graduates .case {
+  touch-action: pan-y pinch-zoom;
+  scroll-margin-top: 16rem;
+}
+#graduates .story small {
+  color: #bbade1;
+}
+#graduates .story h2 {
+  font-size: 46rem;
+}
+#graduates .story {
+  gap: 20rem;
+}
+#graduates .portrait > img {
+  display: block;
+}
+#graduates .row {
+  scroll-behavior: smooth;
+}
+@media (max-width: 999px) {
+  #graduates .story h2 {
+    font-size: 28rem;
+  }
+  #graduates .story {
+    gap: 16rem;
+  }
+  #graduates .portrait {
+    height: clamp(265rem, 74vw, 460rem);
+  }
+  #graduates .person:last-child {
+    scroll-snap-align: end;
+  }
+}
+
+#graduates .portrait{height:auto;min-height:480rem}
+#graduates .portrait>img{position:absolute;inset:0}
+#graduates .metrics{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:8rem}
+#graduates .metrics>div{background:#ffffff12;border-radius:18rem;padding:16rem;font-size:13rem}
+#graduates .metrics>div:first-child{background:var(--violet)}
+#graduates .metrics strong{display:block;font-size:32rem;letter-spacing:-.055em}
+#graduates .numbers>div{display:grid;grid-template-columns:1.2fr 1fr 1fr;text-align:right;font-size:16rem;padding:8rem 0;border-bottom:1px solid #ffffff1c}
+#graduates .numbers>div div:first-child{text-align:left;color:#ded9ea}
+#graduates .numbers>div div:last-child{color:#92e1da}
+#graduates .numbers>div:first-child div{font-size:13rem;color:#c0b9cf}
+#graduates blockquote{font-size:16rem;color:#e3dded;line-height:1.45}
+#graduates .person p b,.person p strong{display:block;color:var(--ink);font-size:16rem}
+#graduates .person p b{color:#715da8;margin-bottom:8rem}
+#graduates .person p strong{margin-top:2rem}
+@media(max-width:999px){
+#graduates .portrait{min-height:0;height:72vw;max-height:410rem}
+#graduates .metrics{grid-template-columns:1fr 1fr}
+#graduates .metrics>div{font-size:11rem;padding:11rem;border-radius:14rem}
+#graduates .metrics>div:first-child{grid-column:span 2;display:flex;align-items:center;justify-content:space-between}
+#graduates .metrics strong{font-size:24rem}
+#graduates .numbers>div{font-size:clamp(10px,3vw,15px);grid-template-columns:1.3fr 1fr 1fr}
+#graduates .numbers>div:first-child div{font-size:10rem}
+#graduates blockquote{font-size:14rem}
+}
+
+#graduates .numbers + .foot {
+  border-top: 0;
+  padding-top: 0;
+}

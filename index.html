@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MeAcademy — Обучение косметологов</title>
+    <link rel="icon" href="favicon.png?v=1" type="image/png" />
+    <link rel="stylesheet" href="style.css?v=demo1" />
+    <link rel="stylesheet" href="mobile.css?v=demo1" />
+    <script defer src="cards.js?v=faq4"></script>
+    <script defer src="app.js?v=demo1"></script>
+    <script defer src="mobile.js?v=demo1"></script>
+    <link rel="stylesheet" href="graduates.css?v=3" />
+    <script defer src="graduates.js?v=2"></script>
+    <link rel="stylesheet" href="signup.css?v=2" />
+  </head>
+  <body id="top">
+    <header>
+      <a class="brand" href="#top"><img src="assets/meacademy.png" alt="MeAcademy" width="148" height="24" style="max-width:148px;height:auto;object-fit:contain" /></a>
+      <div class="format">Форматы<strong>онлайн и очно</strong></div>
+      <nav></nav>
+      <button class="login" data-link="account" aria-label="Личный кабинет">
+        <svg
+          width="17"
+          height="17"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+        >
+          <circle cx="10" cy="7" r="3.5" />
+          <path d="M3 18C4 10 16 10 17 18" /></svg
+        ><span>Личный кабинет</span></button
+      ><button class="btn" data-tab="1">Записаться</button
+      ><button id="menu" aria-label="Меню" aria-expanded="false"></button>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>
+          Обучение<br class="mob" />
+          косметологов<br /><em>по программе клиник</em>
+          <mark>Медиэстетик</mark>
+        </h1>
+        <p>
+          Онлайн-курс с видеоуроками и очная практика с личным наставником.<br
+            class="desk"
+          />
+          Учим технике, которая продаётся, и знаниям, за которые платят.
+        </p>
+        <div class="actions">
+          <a href="#courses" class="btn">Выбрать курс</a
+          ><a href="#lessons" class="dot">3 урока бесплатно</a>
+        </div>
+        <div class="strip rail">
+          <div
+            class="highlights"
+            tabindex="0"
+            role="region"
+            aria-label="Преимущества обучения"
+          >
+            <div class="highlight-group">
+              <figure>
+                <img src="assets/lips.webp?v=demo1" alt="" />
+                <figcaption>Коррекция губ</figcaption>
+              </figure>
+              <article>
+                <small>Доход senior-врача</small>
+                <h3>от 800 000<br />до 1,5 млн ₽ <em>в месяц</em></h3>
+                в клиниках сети Медиэстетик
+              </article>
+              <figure>
+                <img src="assets/team.webp?v=demo1" alt="" />
+                <figcaption class="dark">
+                  Личный наставник <span>на очном курсе</span>
+                </figcaption>
+              </figure>
+              <article>
+                <small>Аппараты на практике</small>
+                <div class="tags">
+                  BBL|Thermage|Ulthera|Zeltiq|Candela|Fraxel|RF
+                </div>
+                500+ первичных пациентов во время обучения
+              </article>
+              <figure>
+                <img src="assets/lesson0.webp?v=demo1" alt="" />
+                <figcaption>Разбор техники по шагам</figcaption>
+              </figure>
+              <article>
+                <small>Онлайн-курс</small>
+                <h3>
+                  28 видеоуроков<br /><em>и 40 часов текстовых материалов</em>
+                </h3>
+                Учитесь в своём темпе
+              </article>
+              <figure>
+                <img src="assets/practice.webp?v=demo1" alt="" />
+                <figcaption class="dark">
+                  Практика <span>на моделях</span>
+                </figcaption>
+              </figure>
+              <article>
+                <small>Очный курс</small>
+                <h3>4 месяца<br /><em>в клинике Медиэстетик</em></h3>
+                Ежедневная обратная связь от наставника
+              </article>
+            </div>
+          </div>
+          <button type="button" class="motion-toggle"></button>
+        </div>
+      </section>
+      <section id="lessons">
+        <div class="heading">
+          <div>
+            <small>Бесплатно · демо-версия курса</small>
+            <h2>Попробуйте обучение<br /><em>до покупки курса</em></h2>
+          </div>
+          <aside>
+            Видеоуроки от практикующих врачей Медиэстетик: разбор техники,
+            дозировок и реальных кейсов.<button class="btn desk" data-tab="0">
+              Получить доступ бесплатно
+            </button>
+          </aside>
+        </div>
+        <div class="rail" id="videos"></div>
+        <button class="btn mob" data-tab="0">Получить доступ бесплатно</button>
+      </section>
+      <section class="panel author">
+        <figure>
+          <img src="assets/author.webp?v=demo1" alt="Марина Юрьевна" />
+          <figcaption>
+            Основатель Медиэстетик<strong
+              >30+ клиник в России, Грузии и Чехии</strong
+            >
+          </figcaption>
+        </figure>
+        <div>
+          <small>Автор программы</small>
+          <h2>Марина Юрьевна<br />Валити-Мчедлидзе</h2>
+          <p>
+            Основатель Медиэстетик. Программу MeAcademy она создала сама, на
+            основе многолетней практики врачей клиник Медиэстетик.
+          </p>
+          <div class="facts">
+            <div><b>30+</b>лет в хирургии<br />и эстетической медицине</div>
+            <div class="purple"><b>100+</b>врачей обучила лично</div>
+            <div class="dark">
+              <b>2</b>авторских метода внедрила в России и СНГ
+            </div>
+          </div>
+          <div class="note dot">
+            Внесла огромный вклад в развитие эстетической медицины в России и
+            СНГ: внедрила технологию золотого армирования тела и метод
+            имплантации волос.
+          </div>
+        </div>
+      </section>
+      <section id="program">
+        <div>
+          <small>Результат обучения</small>
+          <h2>Что вы получите <br class="desk" /><em>после курса</em></h2>
+          <aside>
+            Не набор отдельных техник, а понимание, почему каждое действие
+            делается именно так.
+          </aside>
+        </div>
+        <div id="results"></div>
+        <div class="choose">
+          <a class="btn" href="#courses">Выбрать курс</a
+          ><a class="dot" href="#lessons">Начать с бесплатных уроков</a>
+        </div>
+      </section>
+      <section id="numbers">
+        <div class="heading">
+          <div>
+            <small>Медиэстетик в цифрах</small>
+            <h2>
+              Учитесь там, <br class="desk" /><em
+                >где косметология <br class="desk" />работает как система</em
+              >
+            </h2>
+          </div>
+          <aside>
+            За программой стоит сеть клиник с десятками тысяч пациентов и
+            врачами, которые растут вместе с ней.
+          </aside>
+        </div>
+        <div class="stats">
+          <article>
+            <img src="assets/clinics.webp?v=demo1" alt="" />клиник по всему миру<b
+              >30+</b
+            >
+            <div class="tags">Россия|Грузия|Чехия</div>
+          </article>
+          <article class="purple">
+            <img src="assets/patients.webp?v=demo1" alt="" />пациентов посещают
+            Медиэстетик ежегодно<b>75 000+</b>
+          </article>
+          <article class="dark">
+            в месяц получают senior-врачи в клиниках сети<b
+              >800 000–<br class="mob" />1 500 000 ₽</b
+            >
+            <div class="scale">junior<span>middle</span>senior</div>
+          </article>
+          <article>
+            <b>34</b>junior-врача стали уверенными профессионалами с MeAcademy
+          </article>
+        </div>
+        <button class="film" data-video="clinic">
+          <i></i><span class="dot desk">Видео</span>Как проходит обучение<br />в
+          клиниках Медиэстетик
+        </button>
+      </section>
+      <section id="mentors">
+        <div class="heading">
+          <div>
+            <small>Наставники</small>
+            <h2>
+              Учитесь у экспертов,<br /><em
+                >которые заинтересованы<br />в вашем развитии</em
+              >
+            </h2>
+          </div>
+          <aside>
+            Получите постоянную поддержку, подробный разбор ошибок и ежедневную
+            связь с врачом
+          </aside>
+        </div>
+        <div id="doctors"></div>
+      </section>
+      <section id="courses">
+        <small>Курсы и форматы</small>
+        <h2>
+          Выберите уровень<br /><em
+            >погружения <br class="mob" />в косметологию</em
+          >
+        </h2>
+        <div id="plans"></div>
+      </section>
+      <section id="graduates">
+<div class="top"><div><small>Истории выпускников</small><h2>Как растут врачи<br><em>после обучения в&nbsp;MeAcademy</em></h2></div><div class="pager"><span>01 / 07</span><button class="arrow" aria-label="Предыдущая история"></button><button class="arrow dark" aria-label="Следующая история"></button></div></div>
+<div class="case" aria-live="polite"></div>
+<div class="row" aria-label="Другие выпускники"></div>
+</section>
+      <section class="panel" id="reviews">
+        <div class="heading">
+          <div>
+            <small>Видеоотзывы врачей</small>
+            <h2>
+              Обучение в MeAcademy <br class="mob" />—<br class="desk" />
+              <em>это уверенность <br class="mob" />в своих знаниях</em>
+            </h2>
+          </div>
+          <div class="controls desk">
+            <output></output><button aria-label="Назад">‹</button
+            ><button class="dark" aria-label="Вперёд">›</button>
+          </div>
+        </div>
+        <div id="quotes" class="rail"></div>
+        <div id="dots" class="mob"></div>
+      </section>
+      <section id="faq">
+        <div>
+          <small>FAQ</small>
+          <h2>Отвечаем <em>на часто задаваемые вопросы</em></h2>
+        </div>
+        <div id="questions"></div>
+        <div class="contact dark">
+          Не нашли ответ? Отдел обучения в Санкт-Петербурге<a
+            href="tel:+78127035300"
+            >+7 (812) 703 53 00</a
+          >пр-т Невский, д. 90–92
+        </div>
+      </section>
+      <section class="panel dark" id="career">
+        <div class="heading">
+          <div>
+            <small>Очная программа в клиниках Медиэстетик</small>
+            <h2>
+              Начните профессиональный<br class="desk" />
+              путь <em>до врача уровня senior</em>
+            </h2>
+          </div>
+          <aside>
+            Станьте экспертом во всех видах косметологических направлений: от
+            основ уходовых процедур до мастерства комплексной волюмизации<button
+              class="btn desk"
+              data-link="resume"
+            >
+              Отправить резюме
+            </button>
+          </aside>
+        </div>
+        <div class="benefits">
+          <article>
+            Освойте новые методики, препараты и современное оборудование
+            <span>на очном обучении под руководством личного наставника</span>
+          </article>
+          <article>
+            Получайте стипендию<b>120 000 ₽</b
+            ><strong
+              >в месяц до тех пор, пока ваша зарплата не превысит размер
+              стипендии</strong
+            >
+          </article>
+          <article class="purple">
+            Получите<b>500+</b
+            ><strong
+              >первичных пациентов за 15 месяцев обучения, результаты которых
+              пойдут в ваше портфолио</strong
+            >
+          </article>
+          <article>
+            Изучите технологию работы передовых аппаратов
+            <div class="tags">
+              BBL|Zeltiq|Thermage|Ulthera System|Candela|Fraxel|RF
+            </div>
+          </article>
+          <article>
+            Повысьте свои хард- и софт-скиллы<strong
+              >от постановки рук и продаж своих услуг<br class="desk" />
+              до решения конфликтных ситуаций<br class="desk" />
+              и вербальной коммуникации</strong
+            >
+          </article>
+          <article>
+            Обретите навыки работы
+            <span
+              >с разными линейками препаратов и научитесь точно подбирать
+              протокол под задачу и тип кожи пациента</span
+            >
+          </article>
+        </div>
+        <button class="btn mob" data-link="resume">Отправить резюме</button>
+      </section>
+      <section id="signup">
+<div class="wrap">
+<div class="copy">
+<small>Демо-версия курса</small>
+<h2>Начните обучение<br>
+<em>бесплатно</em>
+</h2>
+<p>Посмотрите, как врачи Медиэстетик выполняют коррекцию губ и&nbsp;овала лица. Разберите технику по&nbsp;шагам в&nbsp;видеоуроках и&nbsp;практикуме.</p>
+<div class="signup-buttons">
+<button type="button" data-popup="lessons" aria-disabled="true">
+<span>
+</span>Получить бесплатные уроки</button>
+<button type="button" data-popup="course" aria-disabled="true">Записаться на курс ↗</button>
+</div>
+</div>
+<div class="scene">
+<div class="practice-frame"><img loading="lazy" src="assets/practice-113A0744.jpg" alt="Практическое занятие в клинике Медиэстетик"></div>
+<div class="badge">
+<div class="faces">
+<img loading="lazy" src="assets/doctor0.webp?v=portraits3" alt="">
+<img loading="lazy" src="assets/doctor1.webp?v=portraits3" alt="">
+<img loading="lazy" src="assets/doctor2.webp?v=portraits3" alt="">
+</div>Наставники MeAcademy</div>
+</div>
+</div>
+</section>
+    </main>
+    <footer class="dark">
+      <div class="columns">
+        <div>
+          <a class="brand" href="#top"><img src="assets/meacademy.png" alt="MeAcademy" width="148" height="24" style="max-width:148px;height:auto;object-fit:contain" /></a>Обучение
+          косметологов по программе клиник Медиэстетик: онлайн и очно
+        </div>
+        <div>
+          <small>Разделы</small>
+          <nav></nav>
+        </div>
+        <div>
+          <small>Отдел обучения в Санкт-Петербурге</small
+          ><a href="tel:+78127035300">+7 (812) 703 53 00</a>пр-т Невский, д.
+          90–92<button data-link="account">Войти в личный кабинет</button>
+        </div>
+        <div>
+          <small>Документы</small
+          ><button data-link="privacy">Политика конфиденциальности</button
+          ><button data-link="education">Образовательная деятельность</button
+          ><button data-link="license">
+            Лицензия на осуществление образовательной деятельности</button
+          ><button data-link="charter">Устав и свидетельства</button>
+        </div>
+      </div>
+      <div class="legal">
+        <div>
+          © 2026. Все права защищены. ООО «Эстетическая косметология», ОГРН
+          1157847461750, ИНН 7841033374. Адрес осуществления образовательной
+          деятельности: 191025, г. Санкт-Петербург, пр-кт Невский, д. 88, лит.
+          Б, пом. 1-Н
+        </div>
+        <div>
+          *Instagram принадлежит компании Meta, признанной экстремистской
+          организацией и запрещенной в РФ
+        </div>
+      </div>
+      <div class="word">meacademy</div>
+    </footer>
+    <dialog>
+      <button aria-label="Закрыть">×</button>
+      <div></div>
+    </dialog>
+  </body>
+</html>

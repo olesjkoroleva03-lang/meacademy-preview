@@ -1,0 +1,1333 @@
+@media (max-width: 999px) {
+  :root {
+    font-size: clamp(0.84px, 0.25641vw, 1.12px);
+    --r: 24rem;
+    --gap: 12rem;
+    --pad: 16rem;
+  }
+  body {
+    max-width: 680px;
+    letter-spacing: -0.03em;
+  }
+  .desk,
+  header nav,
+  header > .btn,
+  .login span,
+  .feature b {
+    display: none !important;
+  }
+  .mob {
+    display: block;
+  }
+  header {
+    padding-top: 16rem;
+    gap: 6rem;
+  }
+  .brand {
+    font-size: 14rem;
+    gap: 8rem;
+  }
+  .brand b {
+    width: 36rem;
+    height: 36rem;
+    font-size: 15rem;
+  }
+  .format {
+    font-size: 10rem;
+    padding-left: 9rem;
+    margin-left: 4rem;
+    line-height: 1.15;
+  }
+  .format strong {
+    font-size: 12rem;
+  }
+  .login,
+  #menu {
+    margin-left: auto;
+    width: 44rem;
+    height: 44rem;
+    padding: 0;
+    border-radius: 50%;
+  }
+  #menu {
+    display: grid;
+    place-items: center;
+    margin: 0;
+    background: var(--light);
+  }
+  #menu:before {
+    content: "";
+    width: 16rem;
+    height: 4rem;
+    border-block: 1rem solid;
+  }
+  header.open nav {
+    display: grid !important;
+    position: absolute;
+    inset: calc(100% + 6rem) 0 auto;
+    gap: 0;
+    border-radius: 18rem;
+    justify-content: stretch;
+    box-shadow: 0 12rem 36rem #39354526;
+  }
+  header nav a {
+    padding: 10rem;
+  }
+  .hero {
+    margin: 44rem 0 134rem;
+  }
+  h1 {
+    font-size: 35rem;
+    line-height: 1.01;
+  }
+  h2 {
+    font-size: 30rem;
+    line-height: 1.02;
+  }
+  h3 {
+    font-size: 22rem;
+  }
+  small {
+    font-size: 10rem;
+    line-height: 14rem;
+    margin-bottom: 12rem;
+  }
+  p,
+  aside,
+  .hero p {
+    font-size: 16rem;
+    line-height: 1.45;
+    width: auto;
+  }
+  .hero p {
+    margin: 18rem 30rem 22rem;
+  }
+  .actions {
+    flex-direction: column;
+    gap: 14rem;
+    margin-inline: 16rem;
+    font-size: 14rem;
+  }
+  .btn,
+  .actions .btn {
+    width: 100%;
+    height: 56rem;
+    font-size: 16rem;
+    padding: 0;
+  }
+  .strip {
+    margin-top: 44rem;
+    gap: 12rem;
+  }
+  .strip > * {
+    height: 250rem;
+    width: 210rem;
+  }
+  .strip article {
+    padding: 18rem;
+    font-size: 11rem;
+  }
+  .strip h3 {
+    font-size: 22rem;
+  }
+  .strip small {
+    font-size: 10rem;
+    letter-spacing: 0.035em;
+    white-space: nowrap;
+  }
+  .strip figure:nth-child(3) {
+    width: 310rem;
+  }
+  .strip article:last-child {
+    width: 285rem;
+  }
+  .strip figcaption {
+    font-size: 12rem;
+    left: 12rem;
+    bottom: 12rem;
+  }
+  .strip .dark {
+    font-size: 16rem;
+  }
+  .heading {
+    display: block;
+    margin-bottom: 24rem;
+  }
+  aside {
+    margin-top: 14rem;
+  }
+  #lessons .heading {
+    margin-bottom: 24rem;
+  }
+  #videos {
+    --lesson-width: 282rem;
+  }
+  #videos button:last-child {
+    scroll-snap-align: end;
+  }
+  #videos button {
+    width: var(--lesson-width);
+    min-height: 380rem;
+    padding: 0 16rem 16rem;
+  }
+  #videos figure,
+  #plans figure {
+    height: 170rem;
+  }
+  #videos h3 {
+    margin: 16rem 0 12rem;
+    font-size: 18rem;
+  }
+  #videos .tags {
+    font-size: 11rem;
+  }
+  #videos strong {
+    font-size: 12rem;
+  }
+  figure > span,
+  #quotes button span {
+    font-size: 11rem;
+    left: 12rem;
+    top: 12rem;
+  }
+  i {
+    width: 44rem;
+    height: 44rem;
+    bottom: 12rem;
+    right: 12rem;
+  }
+  #lessons > .btn {
+    margin-top: 24rem;
+  }
+  .panel {
+    margin-inline: 10rem;
+    padding: 14rem;
+    border-radius: 28rem;
+  }
+  .author {
+    margin-top: 66rem;
+    display: block;
+    padding-bottom: 24rem;
+  }
+  .author figure {
+    height: 360rem;
+    margin-bottom: 20rem;
+  }
+  .author figcaption {
+    inset: auto 12rem 12rem;
+    font-size: 11rem;
+    padding: 10rem 14rem;
+    border-radius: 16rem;
+  }
+  .author strong {
+    font-size: 14rem;
+  }
+  .author small {
+    margin: 0 4rem 14rem;
+  }
+  .author h2,
+  .author p {
+    margin-inline: 4rem;
+  }
+  .author p {
+    margin-block: 14rem 20rem;
+  }
+  .facts {
+    grid-template-columns: 1fr 1fr;
+    gap: 8rem;
+    font-size: 12rem;
+  }
+  .facts > div {
+    padding: 16rem;
+    border-radius: 18rem;
+  }
+  .facts b {
+    font-size: 32rem;
+  }
+  .facts .dark {
+    grid-column: span 2;
+    display: flex;
+    align-items: center;
+    gap: 12rem;
+    font-size: 11rem;
+  }
+  .facts .dark b {
+    margin: 0;
+  }
+  .note {
+    padding: 18rem 14rem 0 4rem;
+    margin-top: 20rem;
+    font-size: 14rem;
+    gap: 12rem;
+  }
+  #program,
+  #faq {
+    display: flex;
+    flex-direction: column;
+    margin-top: 80rem;
+    gap: 22rem;
+    align-items: stretch;
+  }
+  #program aside {
+    margin-top: 14rem;
+  }
+  #results {
+    grid-template-columns: 1fr;
+    gap: 8rem;
+  }
+  #results article {
+    display: flex;
+    gap: 12rem;
+    padding: 16rem;
+    font-size: 14rem;
+    line-height: 1.44;
+    border-radius: 20rem;
+  }
+  #results b {
+    flex: none;
+    align-self: start;
+    margin: 0;
+    padding: 5rem 10rem;
+    font-size: 12rem;
+  }
+  .choose .dot {
+    justify-content: center;
+    margin-top: 14rem;
+    font-size: 14rem;
+  }
+  #numbers,
+  #mentors,
+  #courses,
+  #graduates {
+    margin-top: 112rem;
+  }
+  .stats,
+  #doctors,
+  #plans {
+    grid-template-columns: 1fr;
+    gap: 10rem;
+  }
+  .stats article,
+  .stats .purple,
+  .stats .dark,
+  .stats article:last-child {
+    grid-column: 1;
+    padding: 20rem;
+    height: 190rem;
+    font-size: 12rem;
+    border-radius: 22rem;
+  }
+  .stats article:first-child {
+    padding-right: 46%;
+  }
+  .stats img {
+    width: 44%;
+    inset: 10rem 10rem auto auto;
+    height: calc(100% - 20rem);
+    border-radius: 16rem;
+  }
+  .stats b {
+    font-size: 64rem;
+  }
+  .stats .tags {
+    font-size: 11rem;
+    gap: 0;
+  }
+  .stats .tags span {
+    padding: 0;
+    background: none;
+  }
+  .stats .tags span + span:before {
+    content: " · ";
+    white-space: pre;
+  }
+  .stats .purple {
+    padding-right: 42%;
+  }
+  .stats .purple img {
+    width: 36%;
+    right: 16rem;
+    top: 16rem;
+    height: calc(100% - 16rem);
+  }
+  .stats .purple b {
+    font-size: 51rem;
+  }
+  .stats .dark {
+    height: 182rem;
+    background: var(--ink);
+  }
+  .stats .dark b {
+    font-size: 34rem;
+    margin-bottom: 14rem;
+  }
+  .scale {
+    width: 100%;
+    font-size: 11rem;
+  }
+  .stats article:last-child {
+    height: 200rem;
+    padding-bottom: 14rem;
+    font-size: 13rem;
+    justify-content: start;
+    gap: 10rem;
+  }
+  .stats article:last-child b {
+    line-height: 0.9;
+  }
+  .film {
+    margin-top: 20rem;
+    height: 240rem;
+    padding: 18rem;
+    font-size: 20rem;
+    border-radius: 22rem;
+  }
+  .film i,
+  #quotes i {
+    height: 62rem;
+    width: 62rem;
+    font-size: 16rem;
+    top: 42%;
+  }
+  #doctors,
+  #plans {
+    gap: 22rem;
+  }
+  #doctors article,
+  #doctors .dark {
+    display: block;
+    height: auto;
+    padding: 10rem;
+    border-radius: 26rem;
+  }
+  #doctors figure {
+    height: 330rem;
+    border-radius: 18rem;
+  }
+  #doctors figure span {
+    font-size: 10rem;
+  }
+  #doctors article > div,
+  #doctors .dark > div {
+    padding: 16rem 6rem 6rem;
+    font-size: 12rem;
+    line-height: 1.2;
+  }
+  #doctors h3,
+  #doctors .dark h3 {
+    font-size: 23rem;
+    margin-bottom: 6rem;
+  }
+  .salary,
+  .dark .salary {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 16rem;
+    font-size: 10rem;
+  }
+  .salary > div,
+  .dark .salary > div {
+    display: block;
+    padding: 13rem;
+    border-radius: 16rem;
+  }
+  .salary b,
+  .dark .salary b {
+    font-size: 24rem;
+    margin-bottom: 5rem;
+    white-space: nowrap;
+  }
+  #plans {
+    margin-top: 24rem;
+  }
+  #plans article {
+    min-height: 0;
+  }
+  #plans figure {
+    width: 100%;
+  }
+  #plans article > div {
+    padding: 18rem 20rem 20rem;
+    font-size: 12rem;
+  }
+  #plans h3 {
+    font-size: 26rem;
+    margin: 10rem 0;
+  }
+  #plans p {
+    font-size: 14rem;
+    margin-bottom: 14rem;
+    max-width: none;
+  }
+  #plans b {
+    font-size: 30rem;
+    padding: 14rem 0;
+  }
+  #plans button {
+    height: 50rem;
+    font-size: 14rem;
+  }
+  #stories {
+    margin-top: 20rem;
+    grid-template-columns: 1fr 1fr;
+    gap: 10rem;
+  }
+  #stories .feature {
+    grid-column: span 2;
+    height: 380rem;
+    padding: 20rem;
+    margin-bottom: 12rem;
+    font-size: 12rem;
+    border-radius: 24rem;
+  }
+  .feature span {
+    top: 14rem;
+    left: 14rem;
+    font-size: 11rem;
+  }
+  #stories .feature h3 {
+    font-size: 26rem;
+    margin-bottom: 8rem;
+  }
+  #stories .feature strong {
+    font-size: 13rem;
+    margin-top: 10rem;
+  }
+  .feature strong:after {
+    content: "→";
+  }
+  .feature em {
+    font-size: 11rem;
+  }
+  #stories button {
+    height: auto;
+    min-height: 180rem;
+    padding: 8rem 12rem 14rem;
+    font-size: 10rem;
+    border-radius: 18rem;
+  }
+  #stories button > b {
+    font-size: 26rem;
+    height: 100rem;
+    margin: 0 -4rem 10rem;
+    border-radius: 12rem;
+  }
+  #stories h3 {
+    font-size: 15rem;
+    margin-bottom: 4rem;
+  }
+  #reviews {
+    margin-top: 64rem;
+    padding: 32rem 0 24rem;
+  }
+  #reviews .heading {
+    margin: 0 16rem 20rem;
+  }
+  #quotes {
+    gap: 10rem;
+    scroll-padding-left: 10rem;
+    padding: 0 10rem;
+  }
+  #quotes article {
+    width: 320rem;
+    min-height: 420rem;
+    padding: 10rem 18rem 16rem;
+    border-radius: 24rem;
+  }
+  #quotes article > button {
+    height: 180rem;
+    margin: 0 -8rem;
+    font-size: 0;
+  }
+  #quotes button span {
+    font-size: 11rem;
+  }
+  #quotes i {
+    top: 50%;
+  }
+  #quotes p {
+    font-size: 15rem;
+    margin: 16rem 0;
+  }
+  #quotes article > div {
+    padding-top: 14rem;
+    font-size: 12rem;
+  }
+  #quotes strong {
+    font-size: 15rem;
+  }
+  #dots {
+    display: flex;
+    gap: 6rem;
+    justify-content: center;
+    margin-top: 22rem;
+  }
+  #dots button {
+    border-radius: 12rem;
+    background: #ccc1d8;
+    width: 6rem;
+    height: 6rem;
+  }
+  #dots [aria-current="true"] {
+    background: var(--ink);
+    width: 22rem;
+  }
+  #faq {
+    margin-top: 96rem;
+  }
+  #faq small,
+  #signup small {
+    margin-bottom: 12rem;
+  }
+  details {
+    padding: 16rem 18rem;
+    border-radius: 20rem;
+  }
+  details + details {
+    margin-top: 8rem;
+  }
+  summary {
+    font-size: 16rem;
+    gap: 12rem;
+  }
+  summary:after {
+    width: 36rem;
+    height: 36rem;
+  }
+  details p {
+    font-size: 14rem;
+    margin-top: 16rem;
+  }
+  .contact {
+    font-size: 13rem;
+    padding: 20rem;
+    border-radius: 22rem;
+  }
+  .contact a {
+    font-size: 24rem;
+  }
+  #career,
+  #signup {
+    margin-top: 68rem;
+    padding-top: 32rem;
+  }
+  #career .heading {
+    margin: 0 4rem 18rem;
+  }
+  #career aside {
+    width: auto;
+  }
+  .benefits {
+    grid-template-columns: 1fr 1fr;
+    gap: 16rem 10rem;
+    font-size: 17rem;
+  }
+  .benefits article {
+    grid-column: 1/-1;
+    min-height: 120rem;
+    border-radius: 20rem;
+    padding: 18rem;
+  }
+  .benefits article:first-child {
+    min-height: 230rem;
+    font-size: 16rem;
+    padding: 16rem;
+  }
+  .benefits article:nth-child(2),
+  .benefits article:nth-child(3) {
+    grid-column: auto;
+    font-size: 12rem;
+    padding: 16rem;
+    min-height: 170rem;
+  }
+  .benefits b {
+    font-size: 27rem;
+    white-space: nowrap;
+    margin: 8rem 0 0;
+  }
+  .benefits strong {
+    font-size: 13rem;
+    margin-top: 8rem;
+  }
+  .benefits b + strong {
+    font-size: 11rem;
+  }
+  .benefits .tags {
+    margin-top: 10rem;
+    font-size: 12rem;
+  }
+  #career > .btn {
+    margin-top: 18rem;
+  }
+  #signup {
+    display: block;
+    margin-top: 32rem;
+  }
+  #signup > div {
+    padding: 0 4rem;
+  }
+  #signup .tags {
+    margin: 16rem 0 18rem;
+    gap: 6rem;
+    font-size: 12rem;
+  }
+  #signup .tags span {
+    padding: 7rem 10rem;
+  }
+  form {
+    padding: 18rem;
+    border-radius: 22rem;
+  }
+  .tabs {
+    font-size: 12rem;
+  }
+  .tabs button {
+    height: 40rem;
+  }
+  form h3 {
+    font-size: 20rem;
+    margin: 14rem 0 12rem;
+  }
+  label {
+    font-size: 12rem;
+    margin-bottom: 14rem;
+  }
+  input:not([type="checkbox"]) {
+    height: 50rem;
+  }
+  label:has([type="checkbox"]) {
+    font-size: 11rem;
+    gap: 6rem;
+  }
+  form .btn {
+    margin-top: 16rem;
+    font-size: 15rem;
+  }
+  footer {
+    margin: 24rem 10rem 0;
+    border-radius: 28rem;
+    padding: 28rem 20rem 0;
+  }
+  .columns {
+    grid-template-columns: 1fr 1fr;
+    font-size: 12rem;
+    gap: 24rem 14rem;
+  }
+  .columns > div:first-child,
+  .columns > div:nth-child(3) {
+    grid-column: span 2;
+    padding: 0;
+    font-size: 13rem;
+    order: -1;
+  }
+  footer nav a:first-child {
+    display: block;
+  }
+  footer nav a:nth-child(4) {
+    order: 0;
+  }
+  footer nav a {
+    font-size: 12rem;
+  }
+  footer nav {
+    gap: 9rem;
+  }
+  footer a[href^="tel"] {
+    font-size: 20rem;
+    margin: 6rem 0;
+  }
+  footer.dark small {
+    margin-bottom: 8rem;
+  }
+  footer .brand b {
+    width: 40rem;
+    height: 40rem;
+  }
+  .columns > div:nth-child(3) button {
+    text-decoration: underline;
+    margin-bottom: 0;
+  }
+  .legal {
+    margin-top: 24rem;
+    display: block;
+    font-size: 10rem;
+    padding-top: 16rem;
+  }
+  .legal div:first-child,
+  .legal div:last-child {
+    width: auto;
+    margin-bottom: 14rem;
+  }
+  .word {
+    font-size: min(14.5vw, 99px);
+    height: 0.85em;
+  }
+}
+@media (min-width: 540px) and (max-width: 999px) {
+  #doctors figure,
+  .author figure {
+    height: 460rem;
+  }
+  #plans figure {
+    height: 250rem;
+  }
+  .stats .purple img {
+    width: 44%;
+  }
+  .film {
+    height: 300rem;
+  }
+}
+@media (max-width: 999px) {
+  h1 {
+    font-size: 33rem;
+    line-height: 35rem;
+  }
+  h2 {
+    font-size: 28.5rem;
+    line-height: 30.5rem;
+  }
+  #numbers h2,
+  #reviews h2,
+  #mentors h2 {
+    letter-spacing: -0.072em;
+  }
+  #signup h2 {
+    font-size: 28rem;
+  }
+  #results article {
+    font-size: 14.5rem;
+    line-height: 20rem;
+  }
+  #videos figure {
+    margin-inline: -16rem;
+    width: calc(100% + 32rem);
+  }
+  #quotes article {
+    width: min(320rem, 91%);
+  }
+  #quotes:after {
+    content: "";
+    flex: none;
+    width: max(0rem, calc(100% - 330rem));
+  }
+  #quotes {
+    scroll-padding-left: 10rem;
+  }
+  #dots button:disabled {
+    cursor: default;
+  }
+  #plans p {
+    line-height: 1.48;
+  }
+}
+@media (max-width: 999px) {
+  .btn.mob {
+    display: flex;
+  }
+  .hero p {
+    margin-block: 20rem 26rem;
+  }
+  #results article:first-child {
+    min-height: 112rem;
+    padding-right: 28rem;
+  }
+  #program aside {
+    max-width: 348rem;
+  }
+  #program {
+    gap: 24rem;
+  }
+  #numbers h2 br:not([class]) {
+    display: none;
+  }
+  #numbers h2 em {
+    word-spacing: 0;
+  }
+  #numbers h2 {
+    max-width: 353rem;
+  }
+  #numbers h2 em:after {
+    content: "";
+  }
+  #doctors figure span {
+    font-size: 11rem;
+    top: 10rem;
+    left: 10rem;
+  }
+  #doctors figure button {
+    bottom: 10rem;
+    left: 10rem;
+    font-size: 12rem;
+  }
+  #doctors article > div,
+  #doctors .dark > div {
+    padding-top: 16rem;
+    padding-bottom: 10rem;
+  }
+  .salary > div,
+  .dark .salary > div {
+    padding: 14rem;
+  }
+  .salary b,
+  .dark .salary b {
+    font-size: 24rem;
+  }
+  #plans article > div {
+    padding-bottom: 23rem;
+  }
+  #stories button:nth-child(2),
+  #stories button:nth-child(3) {
+    min-height: 196rem;
+  }
+  #faq {
+    margin-top: 110rem;
+  }
+  details {
+    padding-block: 18rem;
+  }
+  summary {
+    max-width: 100%;
+  }
+  #career aside {
+    font-size: 15.5rem;
+  }
+  .benefits article {
+    font-size: 16rem;
+  }
+  .benefits article:nth-child(2),
+  .benefits article:nth-child(3) {
+    font-size: 12rem;
+  }
+  .benefits article:nth-child(5) {
+    min-height: 120rem;
+  }
+  #signup .tags {
+    font-size: 11.5rem;
+  }
+  form {
+    padding-block: 16rem;
+  }
+  form label {
+    margin-bottom: 12rem;
+  }
+}
+@media (max-width: 999px) {
+  #numbers {
+    margin-top: 130rem;
+  }
+  #mentors {
+    margin-top: 116rem;
+  }
+  #courses {
+    margin-top: 120rem;
+  }
+  #stories button:nth-child(2),
+  #stories button:nth-child(3) {
+    min-height: 198rem;
+  }
+  #reviews {
+    padding-bottom: 30rem;
+  }
+  #career {
+    margin-top: 72rem;
+  }
+  #career .benefits article:nth-child(5) {
+    min-height: 124rem;
+  }
+  #career .benefits article:last-child {
+    min-height: 120rem;
+  }
+  #plans figure span {
+    left: 10rem;
+    top: 10rem;
+  }
+  #plans figure img {
+    object-fit: cover;
+  }
+  .stats .purple img {
+    object-fit: cover;
+  }
+}
+@media (max-width: 999px) {
+  #career .heading {
+    margin-bottom: 28rem;
+  }
+  #career {
+    padding-bottom: 22rem;
+  }
+  #career .benefits article:nth-child(5) {
+    min-height: 132rem;
+  }
+  #signup {
+    padding-bottom: 10rem;
+  }
+  #signup form {
+    padding-bottom: 12rem;
+  }
+}
+@media (max-width: 999px) {
+  .hero {
+    margin: 38rem 0 70rem;
+  }
+  .hero h1 {
+    max-width: 380rem;
+    margin: auto;
+    padding: 0 10rem;
+    text-wrap: balance;
+  }
+  .hero p {
+    margin: 16rem auto 24rem;
+  }
+  .hero .strip {
+    display: block;
+    position: relative;
+    margin-top: 30rem;
+    overflow: visible;
+  }
+  .highlights,
+  .highlight-group {
+    display: flex;
+    scrollbar-width: none;
+  }
+  .highlights {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    height: auto;
+    width: 100%;
+    border-radius: 0;
+  }
+  .highlight-group {
+    gap: 12rem;
+    flex: none;
+    padding-right: 12rem;
+  }
+  .hero .strip article {
+    width: 218rem;
+    height: 202rem;
+    border-radius: 22rem;
+    padding: 17rem 16rem;
+    font-size: 13rem;
+    line-height: 1.35;
+    isolation: isolate;
+    border: 0;
+    text-wrap: pretty;
+  }
+  .hero .strip article:last-child {
+    background: var(--ink);
+    color: white;
+  }
+  .hero .strip article:last-child small {
+    color: #d8cdfc;
+  }
+  .hero .strip .photo {
+    color: white;
+    background: var(--ink);
+  }
+  .photo img,
+  .photo:after {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+  }
+  .photo:after {
+    content: "";
+    background: linear-gradient(transparent 10%, #241c34ed);
+  }
+  .photo small {
+    align-self: start;
+    padding: 5rem 9rem;
+    background: white;
+    border-radius: 30rem;
+    color: var(--ink);
+  }
+  .photo small:before {
+    content: none;
+  }
+  .hero .strip h3 {
+    margin-bottom: 7rem;
+    font-size: 23rem;
+    letter-spacing: -0.05em;
+  }
+  .hero .strip .motion-toggle {
+    position: absolute;
+    top: calc(100% + 9rem);
+    right: 16rem;
+    width: 34rem;
+    height: 34rem;
+    color: var(--ink);
+    background: #fffffff5;
+    border-radius: 50%;
+    font-size: 14rem;
+    text-align: center;
+    box-shadow: 0 2rem 10rem #39354526;
+  }
+  #videos button:last-child i,
+  .author .note,
+  #numbers aside {
+    display: none;
+  }
+  .author {
+    padding-bottom: 14rem;
+  }
+  .author figure {
+    height: 310rem;
+  }
+  .author p {
+    margin: 10rem 4rem 14rem;
+    font-size: 14rem;
+  }
+  .author .facts > div {
+    padding: 12rem;
+    display: flex;
+    gap: 8rem;
+    align-items: center;
+    font-size: 12rem;
+  }
+  .facts b {
+    font-size: 25rem;
+    margin: 0;
+  }
+  #numbers,
+  #program,
+  #mentors,
+  #courses,
+  #graduates {
+    margin-top: 76rem;
+  }
+  #numbers .stats article {
+    padding: 18rem;
+    line-height: 1.3;
+    font-size: 13rem;
+  }
+  #numbers .stats article:nth-child(-n + 2) {
+    padding-right: 44%;
+    gap: 10rem;
+    height: auto;
+    min-height: 188rem;
+  }
+  #numbers .stats small {
+    margin: 0;
+    letter-spacing: 0.04em;
+  }
+  #numbers .stats b {
+    font-size: 36rem;
+    display: block;
+    margin-bottom: 3rem;
+  }
+  #numbers .stats .purple b {
+    font-size: 40rem;
+  }
+  #numbers .stats .dark {
+    height: auto;
+    gap: 20rem;
+  }
+  .pay-scale {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    font-size: 12rem;
+    color: #ddd9e8;
+    position: relative;
+  }
+  .pay-scale:before {
+    content: "";
+    height: 6rem;
+    position: absolute;
+    top: 30rem;
+    left: 0;
+    right: 0;
+    border-radius: 20rem;
+    background: linear-gradient(90deg, #bdacf1, var(--mint));
+  }
+  #numbers .pay-scale b {
+    font-size: 18rem;
+    margin-bottom: 26rem;
+  }
+  .pay-scale div:nth-child(2) {
+    text-align: center;
+  }
+  .pay-scale div:last-child {
+    text-align: right;
+  }
+  #numbers .stats article:last-child {
+    display: flex;
+    align-items: start;
+    justify-content: end;
+    flex-direction: column;
+    background:
+      linear-gradient(transparent, #241e32ed 85%),
+      url(assets/lesson3.webp?v=photos2) center/cover;
+    gap: 9rem;
+    text-wrap: pretty;
+  }
+  #numbers .stats article:last-child div {
+    font-size: 17rem;
+  }
+  #numbers .stats article:last-child b {
+    margin-bottom: 8rem;
+  }
+  #program aside {
+    display: none;
+  }
+  #results article,
+  #results strong {
+    transition:
+      background-color 0.28s,
+      color 0.28s;
+  }
+  #results .reading {
+    background: var(--violet);
+    color: #fff;
+  }
+  #results .reading strong {
+    color: white;
+  }
+  #stories .feature {
+    height: auto;
+    cursor: default;
+    padding: 22rem;
+    gap: 12rem;
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+  #stories .feature span {
+    position: static;
+    align-self: start;
+  }
+  #stories .feature h3 {
+    margin: 6rem 0 0;
+    font-size: 30rem;
+  }
+  .journey {
+    display: flex;
+    align-items: center;
+    gap: 9rem;
+    font-size: 20rem;
+    color: white;
+  }
+  .journey b {
+    display: inline !important;
+    color: var(--mint);
+    background: none;
+    width: auto;
+    height: auto;
+  }
+  .journey em {
+    position: static;
+    align-self: center;
+    background: var(--mint);
+    padding: 4rem 10rem;
+    border-radius: 24rem;
+    color: var(--ink);
+  }
+  .feature blockquote {
+    font-size: 15rem;
+    line-height: 1.45;
+    color: white;
+    padding: 13rem 0;
+    border-block: 1rem solid #ffffff27;
+  }
+  #stories button:not(.feature) {
+    min-height: 0;
+    gap: 6rem;
+    font-size: 11rem;
+  }
+  #stories button:not(.feature) > b {
+    height: 76rem;
+    margin-bottom: 4rem;
+  }
+  #stories button:not(.feature) strong {
+    font-size: 12rem;
+    padding-top: 6rem;
+  }
+  #career .benefits article {
+    min-height: 0;
+    grid-column: 1/-1;
+  }
+  #career .benefits article:nth-child(2) {
+    background: #a2e3df;
+    color: var(--ink);
+    font-size: 15rem;
+  }
+  #career .benefits article:nth-child(2) strong {
+    color: inherit;
+  }
+  #career .benefits b {
+    font-size: 36rem;
+  }
+  #career .benefits article:nth-child(3) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16rem;
+  }
+  #career .benefits article:nth-child(3) b {
+    margin: 0;
+  }
+  #career .benefits b + strong {
+    font-size: 14rem;
+    line-height: 1.4;
+  }
+  #career .benefits article:nth-child(3) strong {
+    margin: 0;
+  }
+  #career .benefits .consult {
+    font-size: 22rem;
+    padding: 18rem;
+  }
+  #career .benefits .consult strong {
+    font-size: 14rem;
+    font-weight: 600;
+    line-height: 1.45;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #results article,
+    #results strong {
+      transition: none;
+    }
+  }
+}
+@media (max-width: 999px) {
+  .facts b,
+  #career .benefits b {
+    flex: none;
+  }
+  #career .benefits article:first-child {
+    min-height: 208rem;
+  }
+  #career .benefits .consult {
+    min-height: 0;
+  }
+  #signup h2 em {
+    display: block;
+  }
+  #results article:first-child {
+    min-height: 0;
+  }
+  #stories button.feature:disabled {
+    opacity: 1;
+    color: #dad6e2;
+  }
+  .hero .strip .motion-toggle {
+    background: var(--light);
+    box-shadow: none;
+  }
+  .hero .strip {
+    margin-bottom: 0;
+  }
+  #numbers .stats article:last-child {
+    background-image:
+      linear-gradient(#241e321c, #241e32f0 90%), url(assets/lesson3.webp?v=photos2);
+  }
+  #graduates h2 {
+    max-width: 310rem;
+  }
+}
+@media (max-width: 999px) {
+  header .brand, footer .brand {
+    width: 124rem;
+  }
+}
